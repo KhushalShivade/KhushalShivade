@@ -4,8 +4,6 @@
   <a href="https://linkedin.com/in/khushal-shivade-k28" target="_blank">
     <img src="https://raw.githubusercontent.com/KhushalShivade/KhushalShivade/main/linkedin.svg" alt="LinkedIn" width="40" height="40" />
   </a>
-  <a href="https://instagram.com/khushalshivade28" target="_blank">
-    <img src="https://raw.githubusercontent.com/KhushalShivade/KhushalShivade/main/instagram.svg" alt="Instagram" width="40" height="40" />
   <a href="mailto:khushalshivade28@gmail.com">
     <img src="https://raw.githubusercontent.com/KhushalShivade/KhushalShivade/main/email.svg" alt="Email" width="40" height="40" />
 </p>
